@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="250" viewBox="0 0 1100 250">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111827"/><stop offset="1" stop-color="#202d49"/></linearGradient><linearGradient id="c" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#60a5fa"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs>
+<rect width="1100" height="250" rx="20" fill="url(#bg)"/><rect x="2" y="2" width="1096" height="246" rx="18" fill="none" stroke="#435477" stroke-width="2"/>
+<text x="48" y="68" fill="#f4f7fb" font-family="Arial,sans-serif" font-size="34" font-weight="700">CLOUD &amp; DEVOPS LEARNING JOURNEY</text>
+<text x="49" y="105" fill="#c2cde0" font-family="Arial,sans-serif" font-size="18">Class-wise notes · Practical learning · Original visual guides</text>
+<g transform="translate(48 145)"><rect width="290" height="66" rx="12" fill="#253653" stroke="#526b91"/><text x="20" y="27" fill="#93c5fd" font-family="Arial" font-size="14" font-weight="700" letter-spacing="1">FOUNDATIONS</text><text x="20" y="49" fill="#edf4fa" font-family="Arial" font-size="17">Linux · OS · Networking basics</text></g>
+<g transform="translate(355 145)"><rect width="290" height="66" rx="12" fill="#253653" stroke="#526b91"/><text x="20" y="27" fill="#c4b5fd" font-family="Arial" font-size="14" font-weight="700" letter-spacing="1">CORE CONCEPTS</text><text x="20" y="49" fill="#edf4fa" font-family="Arial" font-size="17">Cloud · DevOps · CI/CD</text></g>
+<g transform="translate(662 145)"><rect width="390" height="66" rx="12" fill="#253653" stroke="#526b91"/><text x="20" y="27" fill="#86efac" font-family="Arial" font-size="14" font-weight="700" letter-spacing="1">LEARNING ROADMAP</text><text x="20" y="49" fill="#edf4fa" font-family="Arial" font-size="17">AWS · Azure · Automation · Projects</text></g>
+<path d="M1000 48h55v34h-55z" fill="none" stroke="url(#c)" stroke-width="4"/><path d="M1010 65h35M1027 48v34" stroke="#a78bfa" stroke-width="3" stroke-linecap="round"/>
+</svg>
