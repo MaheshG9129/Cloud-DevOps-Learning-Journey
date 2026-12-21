@@ -1,0 +1,43 @@
+# Cloud & DevOps Learning Journey
+
+A growing, hands-on knowledge base of class notes, practical exercises, original diagrams and projects.
+
+**Documentation rule:** One Markdown file represents one class/session. If a session covers several topics, all topics from that session stay together in the same file. They will not be split into separate topic files.
+
+## Class notes
+
+| Session | Topics | Notes |
+|---|---|---|
+| Induction — 27 Nov 2026 | Cloud, DevOps, SRE, SDLC, Agile, CI, Continuous Testing, Continuous Delivery, case-study discussion | [Induction](Sessions/00-Induction.md) |
+| Day 2 | Linux introduction, server/cloud context, learning roadmap | [Day 2](Sessions/02-Linux-Introduction-and-Cloud-Context.md) |
+| Day 3 | VirtualBox, hypervisor, host/guest OS, Ubuntu ISO and VM setup | [Day 3](Sessions/03-VirtualBox-and-Ubuntu-Setup.md) |
+| Day 4 | OS components, kernel, shell, terminal and Bash reference | [Day 4](Sessions/04-Operating-System-Kernel-and-Shell.md) |
+| Day 5 | Terminal practice, navigation, paths and basic commands | [Day 5](Sessions/05-Linux-Command-Line-Basics.md) |
+| Day 6 | Directory creation, nested paths, mkdir options and brace expansion | [Day 6](Sessions/06-Directories-and-Paths.md) |
+| Day 7 | cat, nano, echo and VI editor introduction | [Day 7](Sessions/07-File-Content-and-Editors.md) |
+| Day 8 | cat, more, less, VI follow-up and man vi | [Day 8](Sessions/08-Viewing-Files-with-Pagers.md) |
+| Day 9 | Users, root, system accounts, sudo and su introduction | [Day 9](Sessions/09-Linux-Users-and-Sudo.md) |
+| Day 10 | Linux directory structure, APT, Snap and distribution families | [Day 10](Sessions/10-Filesystem-and-Package-Management.md) |
+| Day 11 | help, man, --help, cp, mv, rm, wildcards and flags | [Day 11](Sessions/11-Help-and-File-Operations.md) |
+| Day 12* | chmod and permission basics (limited source detail) | [Day 12](Sessions/12-Permissions-Introduction.md) |
+
+*The supplied index labels Day 12 as rm/chmod, while the detailed final PDF page is headed Day 11 and contains rm/wildcard content plus a chmod reminder. This repository preserves that source limitation rather than guessing.
+
+## Original visual guides
+
+- [DevOps delivery flow](assets/devops-delivery-flow.svg)
+- [Virtual machine architecture](assets/virtual-machine-architecture.svg)
+- [Linux OS layers](assets/linux-os-layers.svg)
+- [Linux filesystem overview](assets/linux-filesystem-overview.svg)
+- [Linux file operations](assets/linux-file-operations.svg)
+
+## Structure
+
+- Sessions/ — one complete note file per class/session
+- assets/ — original SVG diagrams used in the notes
+
+## How this repository will grow
+
+After each class, the relevant session note will be added or updated with concepts actually covered, commands demonstrated, revision points, practical observations and diagrams where useful. Topics mentioned only as a future roadmap will be labelled as such, not as completed learning.
+
+These are learner-created summaries, not official course material. Commands that modify or delete system data should always be reviewed carefully before use.
