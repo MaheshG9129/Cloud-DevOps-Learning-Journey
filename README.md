@@ -29,6 +29,7 @@ A growing, hands-on knowledge base of class notes, practical exercises, original
 | Day 10 | Linux directory structure, APT, Snap and distribution families | [Day 10](Sessions/10-Filesystem-and-Package-Management.md) |
 | Day 11 | help, man, --help, cp, mv, rm, wildcards and flags | [Day 11](Sessions/11-Help-and-File-Operations.md) |
 | Day 12* | chmod and permission basics (limited source detail) | [Day 12](Sessions/12-Permissions-Introduction.md) |
+| Day 13 | Linux file searching with `find`: name, type, size, time, permissions, ownership, AND/OR and delete filters | [Day 13](Sessions/13-Linux-Find-Command.md) |
 
 *The supplied index labels Day 12 as rm/chmod, while the detailed final PDF page is headed Day 11 and contains rm/wildcard content plus a chmod reminder. This repository preserves that source limitation rather than guessing.
 
