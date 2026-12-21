@@ -1,3 +1,12 @@
+![Cloud and DevOps Learning Journey overview](assets/cloud-devops-overview.svg)
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Learning-Cloud%20%26%20DevOps-2563EB?style=for-the-badge" alt="Cloud and DevOps"/>
+  <img src="https://img.shields.io/badge/Cloud-AWS%20%7C%20Azure-FF9900?style=for-the-badge" alt="AWS and Azure learning path"/>
+  <img src="https://img.shields.io/badge/Notes-Class--wise-8B5CF6?style=for-the-badge" alt="Class-wise notes"/>
+  <img src="https://img.shields.io/badge/Approach-Learn%20%26%20Build-16A34A?style=for-the-badge" alt="Learn and build"/>
+</p>
+
 # Cloud & DevOps Learning Journey
 
 A growing, hands-on knowledge base of class notes, practical exercises, original diagrams and projects.
