@@ -17,22 +17,22 @@ A growing, hands-on knowledge base of class notes, practical exercises, original
 
 | Session | Topics | Notes |
 |---|---|---|
-| Induction — 27 Nov 2026 | Cloud, DevOps, SRE, SDLC, Agile, CI, Continuous Testing, Continuous Delivery, case-study discussion | [Induction](Sessions/00-Induction.md) |
-| Day 2 | Linux introduction, server/cloud context, learning roadmap | [Day 2](Sessions/02-Linux-Introduction-and-Cloud-Context.md) |
-| Day 3 | VirtualBox, hypervisor, host/guest OS, Ubuntu ISO and VM setup | [Day 3](Sessions/03-VirtualBox-and-Ubuntu-Setup.md) |
-| Day 4 | OS components, kernel, shell, terminal and Bash reference | [Day 4](Sessions/04-Operating-System-Kernel-and-Shell.md) |
-| Day 5 | Terminal practice, navigation, paths and basic commands | [Day 5](Sessions/05-Linux-Command-Line-Basics.md) |
-| Day 6 | Directory creation, nested paths, mkdir options and brace expansion | [Day 6](Sessions/06-Directories-and-Paths.md) |
-| Day 7 | cat, nano, echo and VI editor introduction | [Day 7](Sessions/07-File-Content-and-Editors.md) |
-| Day 8 | cat, more, less, VI follow-up and man vi | [Day 8](Sessions/08-Viewing-Files-with-Pagers.md) |
-| Day 9 | Users, root, system accounts, sudo and su introduction | [Day 9](Sessions/09-Linux-Users-and-Sudo.md) |
-| Day 10 | Linux directory structure, APT, Snap and distribution families | [Day 10](Sessions/10-Filesystem-and-Package-Management.md) |
-| Day 11 | help, man, --help, cp, mv, rm, wildcards and flags | [Day 11](Sessions/11-Help-and-File-Operations.md) |
-| Day 12* | chmod and permission basics (limited source detail) | [Day 12](Sessions/12-Permissions-Introduction.md) |
-| Day 13 | Linux file searching with `find`: name, type, size, time, permissions, ownership, AND/OR and delete filters | [Day 13](Sessions/13-Linux-Find-Command.md) |
-| Day 14 | `locate`, `plocate`, database refresh with `updatedb`, and `sed` text processing | [![Click here](https://img.shields.io/badge/Click%20Here-View%20Notes-2F81F7?style=for-the-badge&labelColor=30363D)](Sessions/14-Locate-and-Sed.md) |
+| Induction — 27 Nov 2026 | Cloud, DevOps, SRE, SDLC, Agile, CI, Continuous Testing, Continuous Delivery, case-study discussion | [![Click here](https://img.shields.io/badge/Click%20Here-View%20Notes-2F81F7?style=for-the-badge&labelColor=30363D)](Sessions/00-Induction.md) |
+| Day 2 | Linux introduction, server/cloud context, learning roadmap | [![Click here](https://img.shields.io/badge/Click%20Here-View%20Notes-2F81F7?style=for-the-badge&labelColor=30363D)](Sessions/02-Linux-Introduction-and-Cloud-Context.md) |
+| Day 3 | VirtualBox, hypervisor, host/guest OS, Ubuntu ISO and VM setup | [![Click here](https://img.shields.io/badge/Click%20Here-View%20Notes-2F81F7?style=for-the-badge&labelColor=30363D)](Sessions/03-VirtualBox-and-Ubuntu-Setup.md) |
+| Day 4 | OS components, kernel, shell, terminal and Bash reference | [![Click here](https://img.shields.io/badge/Click%20Here-View%20Notes-2F81F7?style=for-the-badge&labelColor=30363D)](Sessions/04-Operating-System-Kernel-and-Shell.md) |
+| Day 5 | Terminal practice, navigation, paths and basic commands | [![Click here](https://img.shields.io/badge/Click%20Here-View%20Notes-2F81F7?style=for-the-badge&labelColor=30363D)](Sessions/05-Linux-Command-Line-Basics.md) |
+| Day 6 | Directory creation, nested paths, mkdir options and brace expansion | [![Click here](https://img.shields.io/badge/Click%20Here-View%20Notes-2F81F7?style=for-the-badge&labelColor=30363D)](Sessions/06-Directories-and-Paths.md) |
+| Day 7 | cat, nano, echo and VI editor introduction | [![Click here](https://img.shields.io/badge/Click%20Here-View%20Notes-2F81F7?style=for-the-badge&labelColor=30363D)](Sessions/07-File-Content-and-Editors.md) |
+| Day 8 | cat, more, less, VI follow-up and man vi | [![Click here](https://img.shields.io/badge/Click%20Here-View%20Notes-2F81F7?style=for-the-badge&labelColor=30363D)](Sessions/08-Viewing-Files-with-Pagers.md) |
+| Day 9 | Users, root, system accounts, sudo and su introduction | [![Click here](https://img.shields.io/badge/Click%20Here-View%20Notes-2F81F7?style=for-the-badge&labelColor=30363D)](Sessions/09-Linux-Users-and-Sudo.md) |
+| Day 10 | Linux directory structure, APT, Snap and distribution families | [![Click here](https://img.shields.io/badge/Click%20Here-View%20Notes-2F81F7?style=for-the-badge&labelColor=30363D)](Sessions/10-Filesystem-and-Package-Management.md) |
+| Day 11 | help, man, --help, cp, mv, rm, wildcards and flags | [![Click here](https://img.shields.io/badge/Click%20Here-View%20Notes-2F81F7?style=for-the-badge&labelColor=30363D)](Sessions/11-Help-and-File-Operations.md) |
+| Day 12 | chmod and permission basics (limited source detail) | [![Click here](https://img.shields.io/badge/Click%20Here-View%20Notes-2F81F7?style=for-the-badge&labelColor=30363D)](Sessions/12-Permissions-Introduction.md) |
+| Day 13 | Linux file searching with `find`: name, type, size, time, permissions, ownership, AND/OR and delete filters | [![Click here](https://img.shields.io/badge/Click%20Here-View%20Notes-2F81F7?style=for-the-badge&labelColor=30363D)](Sessions/13-Linux-Find-Command.md) |
+| Day 14 | `locate`, `plocate`, database refresh with `updatedb`, and `sed` text processing | [![Click here](https://img.shields.io/badge/Click%20Here-View%20Notes-2F81F7?style=for-the-badge&labelColor=30363D)](https://img.shields.io/badge/Click%20Here-View%20Notes-2F81F7?style=for-the-badge&labelColor=30363D) |
 
-*The supplied index labels Day 12 as rm/chmod, while the detailed final PDF page is headed Day 11 and contains rm/wildcard content plus a chmod reminder. This repository preserves that source limitation rather than guessing.
+Note: The supplied index labels Day 12 as rm/chmod, while the detailed final PDF page is headed Day 11 and contains rm/wildcard content plus a chmod reminder. This repository preserves that source limitation rather than guessing.
 
 ## Original visual guides
 
