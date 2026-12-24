@@ -17,7 +17,7 @@ A growing, hands-on knowledge base of class notes, practical exercises, original
 
 | Session | Topics | Notes |
 |---|---|---|
-| Induction — 27 Nov 2026 | Cloud, DevOps, SRE, SDLC, Agile, CI, Continuous Testing, Continuous Delivery, case-study discussion | [![Click here](https://img.shields.io/badge/Click%20Here-View%20Notes-2F81F7?style=for-the-badge&labelColor=30363D)](Sessions/00-Induction.md) |
+| Day 1 | Cloud, DevOps, SRE, SDLC, Agile, CI, Continuous Testing, Continuous Delivery, case-study discussion | [![Click here](https://img.shields.io/badge/Click%20Here-View%20Notes-2F81F7?style=for-the-badge&labelColor=30363D)](Sessions/00-Induction.md) |
 | Day 2 | Linux introduction, server/cloud context, learning roadmap | [![Click here](https://img.shields.io/badge/Click%20Here-View%20Notes-2F81F7?style=for-the-badge&labelColor=30363D)](Sessions/02-Linux-Introduction-and-Cloud-Context.md) |
 | Day 3 | VirtualBox, hypervisor, host/guest OS, Ubuntu ISO and VM setup | [![Click here](https://img.shields.io/badge/Click%20Here-View%20Notes-2F81F7?style=for-the-badge&labelColor=30363D)](Sessions/03-VirtualBox-and-Ubuntu-Setup.md) |
 | Day 4 | OS components, kernel, shell, terminal and Bash reference | [![Click here](https://img.shields.io/badge/Click%20Here-View%20Notes-2F81F7?style=for-the-badge&labelColor=30363D)](Sessions/04-Operating-System-Kernel-and-Shell.md) |
