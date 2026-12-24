@@ -30,7 +30,8 @@ A growing, hands-on knowledge base of class notes, practical exercises, original
 | Day 11 | help, man, --help, cp, mv, rm, wildcards and flags | [![Click here](https://img.shields.io/badge/Click%20Here-View%20Notes-2F81F7?style=for-the-badge&labelColor=30363D)](Sessions/11-Help-and-File-Operations.md) |
 | Day 12 | chmod and permission basics (limited source detail) | [![Click here](https://img.shields.io/badge/Click%20Here-View%20Notes-2F81F7?style=for-the-badge&labelColor=30363D)](Sessions/12-Permissions-Introduction.md) |
 | Day 13 | Linux file searching with `find`: name, type, size, time, permissions, ownership, AND/OR and delete filters | [![Click here](https://img.shields.io/badge/Click%20Here-View%20Notes-2F81F7?style=for-the-badge&labelColor=30363D)](Sessions/13-Linux-Find-Command.md) |
-| Day 14 | `locate`, `plocate`, database refresh with `updatedb`, and `sed` text processing | [![Click here](https://img.shields.io/badge/Click%20Here-View%20Notes-2F81F7?style=for-the-badge&labelColor=30363D)](https://img.shields.io/badge/Click%20Here-View%20Notes-2F81F7?style=for-the-badge&labelColor=30363D) |
+| Day 14 | `locate`, `plocate`, database refresh with `updatedb`, and introduction to `sed` text processing | [![Click here](https://img.shields.io/badge/Click%20Here-View%20Notes-2F81F7?style=for-the-badge&labelColor=30363D)](Sessions/14-Locate-and-Sed.md) |
+| Day 15 | `sed` append/change, permanent edits, backups, multiple expressions, and `grep` search/options with an introduction to `grep -E` | [![Click here](https://img.shields.io/badge/Click%20Here-View%20Notes-2F81F7?style=for-the-badge&labelColor=30363D)](Sessions/15-Sed-and-Grep.md) |
 
 Note: The supplied index labels Day 12 as rm/chmod, while the detailed final PDF page is headed Day 11 and contains rm/wildcard content plus a chmod reminder. This repository preserves that source limitation rather than guessing.
 
