@@ -32,6 +32,7 @@ A growing, hands-on knowledge base of class notes, practical exercises, original
 | Day 13 | Linux file searching with `find`: name, type, size, time, permissions, ownership, AND/OR and delete filters | [![Click here](https://img.shields.io/badge/Click%20Here-View%20Notes-2F81F7?style=for-the-badge&labelColor=30363D)](Sessions/13-Linux-Find-Command.md) |
 | Day 14 | `locate`, `plocate`, database refresh with `updatedb`, and introduction to `sed` text processing | [![Click here](https://img.shields.io/badge/Click%20Here-View%20Notes-2F81F7?style=for-the-badge&labelColor=30363D)](Sessions/14-Locate-and-Sed.md) |
 | Day 15 | `sed` append/change, permanent edits, backups, multiple expressions, and `grep` search/options with an introduction to `grep -E` | [![Click here](https://img.shields.io/badge/Click%20Here-View%20Notes-2F81F7?style=for-the-badge&labelColor=30363D)](Sessions/15-Sed-and-Grep.md) |
+| Day 16 | Extended regular expressions with `grep -E`, `awk` fields and filters, log-file searches, and `sed` configuration homework | [![Click here](https://img.shields.io/badge/Click%20Here-View%20Notes-2F81F7?style=for-the-badge&labelColor=30363D)](Sessions/16-Grep-Regular-Expressions-and-Awk.md) |
 
 Note: The supplied index labels Day 12 as rm/chmod, while the detailed final PDF page is headed Day 11 and contains rm/wildcard content plus a chmod reminder. This repository preserves that source limitation rather than guessing.
 
