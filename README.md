@@ -33,6 +33,7 @@ A growing, hands-on knowledge base of class notes, practical exercises, original
 | Day 14 | `locate`, `plocate`, database refresh with `updatedb`, and introduction to `sed` text processing | [![Click here](https://img.shields.io/badge/Click%20Here-View%20Notes-2F81F7?style=for-the-badge&labelColor=30363D)](Sessions/14-Locate-and-Sed.md) |
 | Day 15 | `sed` append/change, permanent edits, backups, multiple expressions, and `grep` search/options with an introduction to `grep -E` | [![Click here](https://img.shields.io/badge/Click%20Here-View%20Notes-2F81F7?style=for-the-badge&labelColor=30363D)](Sessions/15-Sed-and-Grep.md) |
 | Day 16 | Extended regular expressions with `grep -E`, `awk` fields and filters, log-file searches, and `sed` configuration homework | [![Click here](https://img.shields.io/badge/Click%20Here-View%20Notes-2F81F7?style=for-the-badge&labelColor=30363D)](Sessions/16-Grep-Regular-Expressions-and-Awk.md) |
+| Day 17 | Scenario-based practice: AWK server-usage analysis, e-commerce log investigation, grep/head/tail pipelines, application directory structure, and sed/AWK configuration management | [![Click here](https://img.shields.io/badge/Click%20Here-View%20Notes-2F81F7?style=for-the-badge&labelColor=30363D)](Sessions/17-Linux-Log-Investigation-and-Configuration-Practice.md) |
 
 Note: The supplied index labels Day 12 as rm/chmod, while the detailed final PDF page is headed Day 11 and contains rm/wildcard content plus a chmod reminder. This repository preserves that source limitation rather than guessing.
 
