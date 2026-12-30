@@ -244,20 +244,93 @@ This combines live log following with filtering for the `error` pattern.
 
 **Path reminder from class:** When a question provides a complete path such as `/var/log/app.log`, use that absolute path. A relative path depends on the current working directory.
 
-## 4. Homework assigned in class — `sed` and a configuration file
+## 4. Homework practice — `sed` and an application configuration file
 
-The instructor assigned a scenario for the next class. The sample file is `config.txt`, containing application configuration entries such as application name, port, database host, and debug settings.
+The instructor assigned this scenario for practice. The file name is `config.txt`. The sample configuration shown in class used entries like these:
 
-The assigned tasks were:
+```ini
+APP_NAME=Myapp
+PORT=8080
+DATABASE_HOST=localhost
+DEBUG=true
+```
 
-1. Replace `development` with `production`.
-2. Delete the complete debug configuration line.
-3. Print only the database configuration.
-4. Replace `debug` with `info` everywhere in the file.
-5. Insert a new line after the port entry: `maximum_connections=100`.
-6. Replace the complete line containing `database_host`.
+The tasks mention replacing `development` with `production`, so an `ENVIRONMENT=development` entry was added to the practice file. The commands below print the transformed result without changing the original file; none uses `sed -i`.
 
-These are homework requirements; the instructor did not demonstrate their solutions in this class.
+### 1. Replace `development` with `production`
+
+```bash
+sed 's/development/production/g' config.txt
+```
+
+- `s` means substitute.
+- The first text is the search pattern; the second is the replacement.
+- `g` replaces every occurrence on each matching line.
+- Without `-i`, the changed result is printed to the terminal and the file stays unchanged.
+
+### 2. Delete the complete `DEBUG` configuration line
+
+```bash
+sed '/^DEBUG/d' config.txt
+```
+
+- `/^DEBUG/` selects lines that begin with `DEBUG`.
+- `d` deletes the selected line from the output.
+- Without `-i`, this does not delete the line from the original file.
+
+### 3. Print only the database configuration
+
+```bash
+sed -n '/DATABASE_HOST/p' config.txt
+```
+
+- `-n` suppresses automatic printing.
+- `/DATABASE_HOST/` selects the line containing that text.
+- `p` prints the selected line.
+
+This matches the uppercase key used in the sample file. Matching is case-sensitive unless a separate case-insensitive option is used.
+
+### 4. Replace `DEBUG` with `INFO` everywhere in the file
+
+```bash
+sed 's/DEBUG/INFO/g' config.txt
+```
+
+This replaces every occurrence of the uppercase text `DEBUG` in the output. The original file remains unchanged because `-i` is not used.
+
+### 5. Insert `MAX_CONNECTIONS=100` after the `PORT` line
+
+```bash
+sed '/^PORT=/a\
+MAX_CONNECTIONS=100' config.txt
+```
+
+- `/^PORT=/` selects the line beginning with `PORT=`.
+- `a` appends the supplied text after the selected line.
+- The inserted key is written as `MAX_CONNECTIONS` (plural), matching the task.
+
+A line-number alternative was also practised: `sed '4i\\MAX_CONNECTIONS=100' config.txt` inserts before line 4. That depends on the port line being line 3 and the desired insertion point being line 4, so matching the `PORT=` line is more robust.
+
+### 6. Replace the complete line containing `DATABASE_HOST`
+
+Example replacement value (the homework prompt did not specify a new value):
+
+```bash
+sed '/^DATABASE_HOST=/c\
+DATABASE_HOST=127.0.0.1' config.txt
+```
+
+- `/^DATABASE_HOST=/` selects the database-host configuration line.
+- `c` replaces the complete selected line.
+- `127.0.0.1` is only an example replacement value; use the value required by the exercise or instructor.
+
+### Important notes from practice
+
+- `sed 's/old/new/g' file` prints a transformed result; it does not save the change to the original file.
+- `sed -i ... file` edits the original file in place. Use it only when a permanent edit is intended and the command has been checked.
+- Linux text matching is case-sensitive by default. For example, `DATABASE_HOST`, `Database_HOST`, and `database_host` are different strings.
+- The sample file and practice file may contain additional entries. The commands above operate on matching text or lines, not on a fixed output line number unless a line number is explicitly used.
+- The instructor assigned these tasks as homework; the solutions in this section were completed during subsequent hands-on practice, not demonstrated in the original class.
 
 ## 5. Quick revision
 
