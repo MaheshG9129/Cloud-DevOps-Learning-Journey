@@ -221,3 +221,16 @@ head -5 /home/devops/apps/app/config/config.txt
 
 ---
 *Learner-created notes based on the class transcript. Example paths and values should be adjusted to the actual lab environment before execution.*
+
+## 7. Lab verification and safe execution notes
+
+Before running the examples in a VM or on a server:
+
+1. Confirm that the sample log and configuration paths exist in your environment. The paths in this scenario are illustrative and may not exist on a fresh Ubuntu VM.
+2. Check the input file before filtering it, for example with `cat` or `head`.
+3. Run non-destructive `sed` commands first to preview the output. Add `-i` only when a permanent file update is intended.
+4. When using `>`, remember that the destination file is overwritten. Use a new report filename when the earlier report must be preserved.
+5. Stop a live `tail -f` command with `Ctrl+C` when monitoring is complete.
+6. Verify the result after each configuration change by reading the file again.
+
+These checks help prevent accidental edits and make log-investigation results easier to validate.
